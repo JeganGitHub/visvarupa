@@ -1,0 +1,70 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Carakasaṃhitā (SARIT TEI, Trikamji edition)",
+      "id": "cs",
+      "levels": [
+        "sthana",
+        "adhyaya",
+        "pada",
+        "passage"
+      ],
+      "passages": "corpus/cs",
+      "sources": [
+        "src:charaka-text"
+      ],
+      "structure": "corpus/cs.structure.json",
+      "title": "Caraka Saṃhitā"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "Numbered Sanskrit readings across eight sthānas",
+      "Contextual extraction from the opening windows of Sūtrasthāna 1 and Śārīrasthāna 1"
+    ],
+    "pending": "Unnumbered and unresolved passages in the edition inventory, and contextual extraction beyond the opening windows."
+  },
+  "id": "caraka",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "CC-BY-SA-3.0"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "charaka",
+  "sources": [
+    {
+      "author": "Agniveśa, Caraka and Dṛḍhabala; edited by Yādavaśarman Trivikramātmaja Ācārya; SARIT project",
+      "commit": "1b819c4763a20e0270aba3d0e7f3cae55b37cee6",
+      "id": "src:charaka-text",
+      "lang": "sa",
+      "licence": "Creative Commons Attribution-ShareAlike 3.0 Unported License",
+      "notes": "ingested by visvarupa new-text from sarit-numbered.tsv; Devanāgarī/IAST by deterministic transliteration; machine-readable text by Tsutomu Yamashita, Yasutaka Muroya, Yukio Yamanaka and Madhu K. P.; TEI by Dominik Wujastyk.",
+      "redistribute": true,
+      "retrieved": "2026-12-12",
+      "role": "primary-text",
+      "sha256": "db7a118701c4395e8d1b2595f3f4bcba304aa6518a5a36389d8b69e23d59a01e",
+      "title": "Carakasaṃhitā (SARIT TEI, Trikamji edition)",
+      "url": "https://github.com/sarit/SARIT-corpus/blob/1b819c4763a20e0270aba3d0e7f3cae55b37cee6/carakasamhita.xml"
+    }
+  ],
+  "thesis": "Follow the transmission of Ayurveda and the Caraka Saṃhitā’s account of the person, mind and faculties of experience.",
+  "title": {
+    "en": "Caraka Saṃhitā",
+    "sa": "चरकसंहिता"
+  },
+  "tradition": "ayurveda",
+  "ui": {
+    "accent": "#9DBE6E",
+    "accent_light": "#53702D",
+    "featured": [
+      "caraka:concept/ayurveda",
+      "caraka:person/atreya",
+      "caraka:concept/manas"
+    ],
+    "order": 17,
+    "short": "Caraka Saṃhitā"
+  },
+  "version": "0.1.0"
+}

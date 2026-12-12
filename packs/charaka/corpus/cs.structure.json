@@ -1,0 +1,821 @@
+{
+  "books": {
+    "1": "sūtrasthānam",
+    "2": "nidānasthānam",
+    "3": "vimānasthānam",
+    "4": "śārīrasthāna",
+    "5": "indriyasthānam",
+    "6": "cikitsāsthānam",
+    "7": "kalpasthānam",
+    "8": "siddhisthānam"
+  },
+  "corpus": "cs",
+  "levels": [
+    "sthana",
+    "adhyaya",
+    "pada",
+    "passage"
+  ],
+  "sections": [],
+  "units": [
+    {
+      "n": 140,
+      "name": "prathamo 'adhyāyaḥ",
+      "path": "1.1.1"
+    },
+    {
+      "n": 36,
+      "name": "dvitīyo 'adhyāyaḥ",
+      "path": "1.2.1"
+    },
+    {
+      "n": 30,
+      "name": "tṛtīyo 'adhyāyaḥ",
+      "path": "1.3.1"
+    },
+    {
+      "n": 29,
+      "name": "caturtho 'adhyāyaḥ",
+      "path": "1.4.1"
+    },
+    {
+      "n": 111,
+      "name": "pañcamo 'adhyāyaḥ",
+      "path": "1.5.1"
+    },
+    {
+      "n": 51,
+      "name": "ṣaṣṭho 'adhyāyaḥ",
+      "path": "1.6.1"
+    },
+    {
+      "n": 66,
+      "name": "saptamo 'adhyāyaḥ",
+      "path": "1.7.1"
+    },
+    {
+      "n": 34,
+      "name": "aṣṭamo 'adhyāyaḥ",
+      "path": "1.8.1"
+    },
+    {
+      "n": 28,
+      "name": "navamo 'adhyāyaḥ",
+      "path": "1.9.1"
+    },
+    {
+      "n": 24,
+      "name": "daśamo 'adhyāyaḥ",
+      "path": "1.10.1"
+    },
+    {
+      "n": 65,
+      "name": "ekādaśa 'adhyāyaḥ",
+      "path": "1.11.1"
+    },
+    {
+      "n": 17,
+      "name": "dvādaśo 'adhyāyaḥ",
+      "path": "1.12.1"
+    },
+    {
+      "n": 100,
+      "name": "trayodaśo 'adhyāyaḥ",
+      "path": "1.13.1"
+    },
+    {
+      "n": 71,
+      "name": "caturdaśa 'adhyāyaḥ",
+      "path": "1.14.1"
+    },
+    {
+      "n": 25,
+      "name": "pañcadaśo 'adhyāyaḥ",
+      "path": "1.15.1"
+    },
+    {
+      "n": 41,
+      "name": "ṣoḍaśo 'adhyāyaḥ",
+      "path": "1.16.1"
+    },
+    {
+      "n": 121,
+      "name": "saptadaśo 'adhyāyaḥ",
+      "path": "1.17.1"
+    },
+    {
+      "n": 56,
+      "name": "aṣṭādaśo 'adhyāyaḥ",
+      "path": "1.18.1"
+    },
+    {
+      "n": 9,
+      "name": "ūnaviṃśo 'adhyāyaḥ",
+      "path": "1.19.1"
+    },
+    {
+      "n": 25,
+      "name": "viṃśo 'adhyāyaḥ",
+      "path": "1.20.1"
+    },
+    {
+      "n": 62,
+      "name": "ekaviṃśo 'adhyāyaḥ",
+      "path": "1.21.1"
+    },
+    {
+      "n": 44,
+      "name": "dvāviṃśo 'adhyāyaḥ",
+      "path": "1.22.1"
+    },
+    {
+      "n": 40,
+      "name": "trayoviṃśo 'adhyāyaḥ",
+      "path": "1.23.1"
+    },
+    {
+      "n": 60,
+      "name": "caturviṃśo 'adhyāyaḥ",
+      "path": "1.24.1"
+    },
+    {
+      "n": 51,
+      "name": "pañcaviṃśo 'adhyāyaḥ",
+      "path": "1.25.1"
+    },
+    {
+      "name": "ṣaḍviṃśo 'adhyāyaḥ",
+      "path": "1.26.1",
+      "verses": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78",
+        "79",
+        "80",
+        "81",
+        "82",
+        "83",
+        "84",
+        "85",
+        "86",
+        "87",
+        "88",
+        "89",
+        "90",
+        "91",
+        "92",
+        "93",
+        "94",
+        "95",
+        "96",
+        "97",
+        "98",
+        "99",
+        "100",
+        "101",
+        "102",
+        "103",
+        "104",
+        "105",
+        "106",
+        "107",
+        "108",
+        "109",
+        "110",
+        "111",
+        "112",
+        "113"
+      ]
+    },
+    {
+      "n": 352,
+      "name": "saptaviṃśo 'adhyāyaḥ",
+      "path": "1.27.1"
+    },
+    {
+      "n": 48,
+      "name": "aṣṭāviṃśo 'adhyāyaḥ",
+      "path": "1.28.1"
+    },
+    {
+      "n": 14,
+      "name": "ūnatriṃśo 'adhyāyaḥ",
+      "path": "1.29.1"
+    },
+    {
+      "n": 89,
+      "name": "triṃśo 'adhyāyaḥ",
+      "path": "1.30.1"
+    },
+    {
+      "n": 44,
+      "name": "prathamo 'adhyāyaḥ",
+      "path": "2.1.1"
+    },
+    {
+      "n": 29,
+      "name": "dvitīyo 'adhyāyaḥ",
+      "path": "2.2.1"
+    },
+    {
+      "n": 18,
+      "name": "tṛtīyo 'adhyāyaḥ",
+      "path": "2.3.1"
+    },
+    {
+      "n": 55,
+      "name": "caturtho 'adhyāyaḥ",
+      "path": "2.4.1"
+    },
+    {
+      "n": 16,
+      "name": "pañcamo 'adhyāyaḥ",
+      "path": "2.5.1"
+    },
+    {
+      "n": 17,
+      "name": "ṣaṣṭho 'adhyāyaḥ",
+      "path": "2.6.1"
+    },
+    {
+      "name": "saptamo 'adhyāyaḥ",
+      "path": "2.7.1",
+      "verses": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "71"
+      ]
+    },
+    {
+      "n": 44,
+      "name": "aṣṭamo 'adhyāyaḥ",
+      "path": "2.8.1"
+    },
+    {
+      "n": 28,
+      "name": "prathamo 'adhyāyaḥ",
+      "path": "3.1.1"
+    },
+    {
+      "n": 19,
+      "name": "dvitīyo 'adhyāyaḥ",
+      "path": "3.2.1"
+    },
+    {
+      "n": 52,
+      "name": "tṛtīyo 'adhyāyaḥ",
+      "path": "3.3.1"
+    },
+    {
+      "n": 14,
+      "name": "caturtho 'adhyāyaḥ",
+      "path": "3.4.1"
+    },
+    {
+      "name": "pañcamo 'adhyāyaḥ",
+      "path": "3.5.1",
+      "verses": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31"
+      ]
+    },
+    {
+      "n": 22,
+      "name": "ṣaṣṭho 'adhyāyaḥ",
+      "path": "3.6.1"
+    },
+    {
+      "n": 32,
+      "name": "saptamo 'adhyāyaḥ",
+      "path": "3.7.1"
+    },
+    {
+      "n": 157,
+      "name": "aṣṭamo 'adhyāyaḥ",
+      "path": "3.8.1"
+    },
+    {
+      "n": 156,
+      "name": "prathamo 'adhyāyaḥ",
+      "path": "4.1.1"
+    },
+    {
+      "n": 48,
+      "name": "dvitīyo 'adhyāyaḥ",
+      "path": "4.2.1"
+    },
+    {
+      "n": 27,
+      "name": "tṛtīyo 'adhyāyaḥ",
+      "path": "4.3.1"
+    },
+    {
+      "n": 45,
+      "name": "caturtho 'adhyāyaḥ",
+      "path": "4.4.1"
+    },
+    {
+      "n": 26,
+      "name": "pañcamo 'adhyāyaḥ",
+      "path": "4.5.1"
+    },
+    {
+      "n": 34,
+      "name": "ṣaṣṭho 'adhyāyaḥ",
+      "path": "4.6.1"
+    },
+    {
+      "n": 20,
+      "name": "saptamo 'adhyāyaḥ",
+      "path": "4.7.1"
+    },
+    {
+      "n": 69,
+      "name": "aṣṭamo 'adhyāyaḥ",
+      "path": "4.8.1"
+    },
+    {
+      "n": 26,
+      "name": "prathamo 'adhyāyaḥ",
+      "path": "5.1.1"
+    },
+    {
+      "n": 23,
+      "name": "dvitīyo 'adhyāyaḥ",
+      "path": "5.2.1"
+    },
+    {
+      "n": 7,
+      "name": "tritīyo 'adhyāyaḥ",
+      "path": "5.3.1"
+    },
+    {
+      "n": 27,
+      "name": "caturtho 'adhyāyaḥ",
+      "path": "5.4.1"
+    },
+    {
+      "n": 47,
+      "name": "pañcamo 'adhyāyaḥ",
+      "path": "5.5.1"
+    },
+    {
+      "n": 25,
+      "name": "ṣaṣṭho 'adhyāyaḥ",
+      "path": "5.6.1"
+    },
+    {
+      "n": 32,
+      "name": "saptamo 'adhyāyaḥ",
+      "path": "5.7.1"
+    },
+    {
+      "n": 27,
+      "name": "aṣṭamo 'adhyāyaḥ",
+      "path": "5.8.1"
+    },
+    {
+      "n": 24,
+      "name": "navamo 'adhyāyaḥ",
+      "path": "5.9.1"
+    },
+    {
+      "n": 21,
+      "name": "daśamo 'adhyāyaḥ",
+      "path": "5.10.1"
+    },
+    {
+      "n": 29,
+      "name": "ekādaśo 'adhyāyaḥ",
+      "path": "5.11.1"
+    },
+    {
+      "n": 90,
+      "name": "dvādaśo 'adhyāyaḥ",
+      "path": "5.12.1"
+    },
+    {
+      "n": 81,
+      "path": "6.1.1"
+    },
+    {
+      "n": 23,
+      "name": "rasāyanādhyāye dvitīyaḥ pādaḥ",
+      "path": "6.1.2"
+    },
+    {
+      "n": 66,
+      "name": "rasāyanādhyāye tṛtīyaḥ pādaḥ",
+      "path": "6.1.3"
+    },
+    {
+      "n": 64,
+      "name": "rasāyanādhyāye caturthaḥ pādaḥ",
+      "path": "6.1.4"
+    },
+    {
+      "n": 53,
+      "name": "vājīkaraṇādhyāye prathamaḥ pādaḥ",
+      "path": "6.2.1"
+    },
+    {
+      "n": 32,
+      "name": "vājīkaraṇādhyāye dvitīyaḥ pādaḥ",
+      "path": "6.2.2"
+    },
+    {
+      "n": 31,
+      "name": "vājīkaraṇādhyāye tṛtīyaḥ pādaḥ",
+      "path": "6.2.3"
+    },
+    {
+      "n": 53,
+      "name": "vājīkaraṇādhyāye caturthaḥ pādaḥ",
+      "path": "6.2.4"
+    },
+    {
+      "n": 346,
+      "name": "tṛtīyo 'adhyāyaḥ",
+      "path": "6.3.1"
+    },
+    {
+      "n": 111,
+      "name": "caturtho 'adhyāyaḥ",
+      "path": "6.4.1"
+    },
+    {
+      "n": 188,
+      "name": "pañcamo 'adhyāyaḥ",
+      "path": "6.5.1"
+    },
+    {
+      "n": 61,
+      "name": "ṣaṣṭho 'adhyāyaḥ",
+      "path": "6.6.1"
+    },
+    {
+      "n": 180,
+      "name": "saptamo 'adhyāyaḥ",
+      "path": "6.7.1"
+    },
+    {
+      "n": 191,
+      "name": "aṣṭamo 'adhyāyaḥ",
+      "path": "6.8.1"
+    },
+    {
+      "n": 98,
+      "name": "navamo 'adhyāyaḥ",
+      "path": "6.9.1"
+    },
+    {
+      "n": 68,
+      "name": "daśamo 'adhyāyaḥ",
+      "path": "6.10.1"
+    },
+    {
+      "n": 97,
+      "name": "ekādaśo 'adhyāyaḥ",
+      "path": "6.11.1"
+    },
+    {
+      "n": 102,
+      "name": "dvādaśo 'adhyāyaḥ",
+      "path": "6.12.1"
+    },
+    {
+      "n": 196,
+      "name": "trayodaśo 'adhyāyaḥ",
+      "path": "6.13.1"
+    },
+    {
+      "n": 255,
+      "name": "caturdaśo 'adhyāyaḥ",
+      "path": "6.14.1"
+    },
+    {
+      "n": 249,
+      "name": "pañcadaśo 'adhyāyaḥ",
+      "path": "6.15.1"
+    },
+    {
+      "n": 139,
+      "name": "ṣoḍaśo 'adhyāyaḥ",
+      "path": "6.16.1"
+    },
+    {
+      "n": 151,
+      "name": "saptadaśo 'adhyāyaḥ",
+      "path": "6.17.1"
+    },
+    {
+      "n": 191,
+      "name": "aṣṭādaśo 'adhyāyaḥ",
+      "path": "6.18.1"
+    },
+    {
+      "n": 123,
+      "name": "ekonaviṃśo 'adhyāyaḥ",
+      "path": "6.19.1"
+    },
+    {
+      "n": 48,
+      "name": "viṃśo 'adhyāyaḥ",
+      "path": "6.20.1"
+    },
+    {
+      "n": 146,
+      "name": "ekaviṃśo 'adhyāyaḥ",
+      "path": "6.21.1"
+    },
+    {
+      "n": 63,
+      "name": "dvāviṃśo 'adhyāyaḥ",
+      "path": "6.22.1"
+    },
+    {
+      "n": 254,
+      "name": "trayoviṃśo 'adhyāyaḥ",
+      "path": "6.23.1"
+    },
+    {
+      "n": 211,
+      "name": "caturviṃśo 'adhyāyaḥ",
+      "path": "6.24.1"
+    },
+    {
+      "n": 121,
+      "name": "pañcaviṃśo 'adhyāyaḥ",
+      "path": "6.25.1"
+    },
+    {
+      "n": 294,
+      "name": "ṣaḍviṃśo 'adhyāyaḥ",
+      "path": "6.26.1"
+    },
+    {
+      "n": 62,
+      "name": "saptaviṃśo 'adhyāyaḥ",
+      "path": "6.27.1"
+    },
+    {
+      "n": 249,
+      "name": "aṣṭāviṃśo 'adhyāyaḥ",
+      "path": "6.28.1"
+    },
+    {
+      "n": 165,
+      "name": "ekonatriṃśo 'adhyāyaḥ",
+      "path": "6.29.1"
+    },
+    {
+      "n": 340,
+      "name": "triṃśo 'adhyāyaḥ",
+      "path": "6.30.1"
+    },
+    {
+      "n": 30,
+      "name": "prathamo 'adhyāyaḥ",
+      "path": "7.1.1"
+    },
+    {
+      "n": 15,
+      "name": "dvitīyo 'adhyāyaḥ",
+      "path": "7.2.1"
+    },
+    {
+      "n": 23,
+      "name": "tṛtīyo 'adhyāyaḥ",
+      "path": "7.3.1"
+    },
+    {
+      "n": 20,
+      "name": "caturtho 'adhyāyaḥ",
+      "path": "7.4.1"
+    },
+    {
+      "n": 12,
+      "name": "pañcamo 'adhyāyaḥ",
+      "path": "7.5.1"
+    },
+    {
+      "n": 14,
+      "name": "ṣaṣṭho 'adhyāyaḥ",
+      "path": "7.6.1"
+    },
+    {
+      "n": 80,
+      "name": "saptamo 'adhyāyaḥ",
+      "path": "7.7.1"
+    },
+    {
+      "n": 18,
+      "name": "aṣṭamo 'adhyāyaḥ",
+      "path": "7.8.1"
+    },
+    {
+      "n": 18,
+      "name": "navamo 'adhyāyaḥ",
+      "path": "7.9.1"
+    },
+    {
+      "n": 22,
+      "name": "daśamo 'adhyāyaḥ",
+      "path": "7.10.1"
+    },
+    {
+      "n": 19,
+      "name": "ekādaśo 'adhyāyaḥ",
+      "path": "7.11.1"
+    },
+    {
+      "n": 107,
+      "name": "dvādaśo 'adhyāyaḥ",
+      "path": "7.12.1"
+    },
+    {
+      "n": 61,
+      "name": "prathamo 'adhyāyaḥ",
+      "path": "8.1.1"
+    },
+    {
+      "n": 28,
+      "name": "dvitīyo 'adhyāyaḥ",
+      "path": "8.2.1"
+    },
+    {
+      "n": 71,
+      "name": "tṛtīyo 'adhyāyaḥ",
+      "path": "8.3.1"
+    },
+    {
+      "n": 56,
+      "name": "caturtho 'adhyāyaḥ",
+      "path": "8.4.1"
+    },
+    {
+      "n": 19,
+      "name": "pañcamo 'adhyāyaḥ",
+      "path": "8.5.1"
+    },
+    {
+      "n": 95,
+      "name": "ṣaṣṭho 'adhyāyaḥ",
+      "path": "8.6.1"
+    },
+    {
+      "n": 66,
+      "name": "saptamo 'adhyāyaḥ",
+      "path": "8.7.1"
+    },
+    {
+      "n": 46,
+      "name": "aṣṭamo 'adhyāyaḥ",
+      "path": "8.8.1"
+    },
+    {
+      "n": 119,
+      "name": "navamo 'adhyāyaḥ",
+      "path": "8.9.1"
+    },
+    {
+      "n": 48,
+      "name": "daśamo 'adhyāyaḥ",
+      "path": "8.10.1"
+    },
+    {
+      "n": 37,
+      "name": "ekādaśo 'adhyāyaḥ",
+      "path": "8.11.1"
+    },
+    {
+      "n": 55,
+      "name": "dvādaśo 'adhyāyaḥ",
+      "path": "8.12.1"
+    }
+  ]
+}

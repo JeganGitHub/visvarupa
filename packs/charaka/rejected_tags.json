@@ -1,0 +1,108 @@
+{
+  "count": 17,
+  "items": [
+    {
+      "locus": "cs:1.1.1.82",
+      "node": "caraka:concept/abhaya",
+      "run": "cs-01-01-001-a",
+      "why": "Abhayā is a plant name in a list of botanicals."
+    },
+    {
+      "locus": "cs:4.1.1.31",
+      "node": "caraka:concept/artha",
+      "run": "cs-04-01-001-a",
+      "why": "Arthāḥ are sensory objects such as sound, glossed here as viṣayāḥ, rather than artha as wealth or human aim."
+    },
+    {
+      "locus": "cs:4.1.1.18",
+      "node": "caraka:concept/bhava",
+      "run": "cs-04-01-001-a",
+      "why": "Bhāva denotes the simple presence of cognition, paired with its absence."
+    },
+    {
+      "locus": "cs:1.1.1.39",
+      "node": "caraka:concept/buddhi",
+      "run": "cs-01-01-001-a",
+      "why": "Buddhi is personified among the knowledge deities entering the scholars."
+    },
+    {
+      "locus": "cs:1.1.1.39",
+      "node": "caraka:concept/dhriti",
+      "run": "cs-01-01-001-a",
+      "why": "Dhṛti is personified among the knowledge deities entering the scholars."
+    },
+    {
+      "locus": "cs:4.1.1.21",
+      "node": "caraka:concept/karman",
+      "run": "cs-04-01-001-a",
+      "why": "Karma here names the operation of the mind, specifically its control of the senses and itself."
+    },
+    {
+      "locus": "cs:1.1.1.39",
+      "node": "caraka:concept/kirti",
+      "run": "cs-01-01-001-a",
+      "why": "Kīrti is personified among the knowledge deities entering the scholars."
+    },
+    {
+      "locus": "cs:1.1.1.24",
+      "node": "caraka:concept/punya",
+      "run": "cs-01-01-001-a",
+      "why": "Puṇyam qualifies the transmitted instruction as holy or auspicious here."
+    },
+    {
+      "locus": "cs:1.1.1.36",
+      "node": "caraka:concept/punya",
+      "run": "cs-01-01-001-a",
+      "why": "Puṇyam qualifies the acclamation heard by the celestial sages."
+    },
+    {
+      "locus": "cs:1.1.1.8",
+      "node": "caraka:concept/samkhya",
+      "run": "cs-01-01-001-a",
+      "why": "Sāṅkhya stands in a list of individual sages here."
+    },
+    {
+      "locus": "cs:1.1.1.39",
+      "node": "caraka:concept/siddhi",
+      "run": "cs-01-01-001-a",
+      "why": "Siddhi is personified among the knowledge deities entering the scholars."
+    },
+    {
+      "locus": "cs:4.1.1.19",
+      "node": "caraka:concept/smriti",
+      "run": "cs-04-01-001-a",
+      "why": "Smṛtau is a verbal adjective meaning the two qualities are traditionally stated, rather than the name of the memory faculty."
+    },
+    {
+      "locus": "cs:1.1.1.54",
+      "node": "caraka:concept/yoga",
+      "run": "cs-01-01-001-a",
+      "why": "Yoga denotes conjunction or use in the analysis of causes of disease."
+    },
+    {
+      "locus": "cs:1.1.1.59",
+      "node": "caraka:person/khara",
+      "run": "cs-01-01-001-a",
+      "why": "Khara is the adjective rough in a sequence of properties."
+    },
+    {
+      "locus": "cs:1.1.1.38",
+      "node": "caraka:person/shiva",
+      "run": "cs-01-01-001-a",
+      "why": "Śivo is an adjective describing the propitious breeze."
+    },
+    {
+      "locus": "cs:1.1.1.57",
+      "node": "caraka:person/vayu",
+      "run": "cs-01-01-001-a",
+      "why": "Vāyu is classified with pitta and kapha as a bodily doṣa here."
+    },
+    {
+      "locus": "cs:1.1.1.66",
+      "node": "caraka:person/vayu",
+      "run": "cs-01-01-001-a",
+      "why": "Vāyu denotes the bodily doṣa alongside pitta and śleṣman."
+    }
+  ],
+  "note": "hub tags rejected by an extraction agent (explicit choice in a batch); new-text --refresh and promote honour this list"
+}

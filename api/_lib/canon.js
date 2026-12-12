@@ -417,13 +417,14 @@ export class Canon {
         books.books.filter((b) => (b.corpus ?? primary) === L.corpus).slice(0, 3).flatMap((b) => b.units.slice(0, 2).map((u) => `${L.corpus}:${u[0]}.1`)));
     }
     const vn = parseInt(L.verse, 10);
-    if (urow && urow[1] && vn > urow[1]) {
-      throw new ToolError(`${this.corpusTitle.get(L.corpus) ?? p.title} ${L.unit} has ${fmt(urow[1])} verses; ${L.locus} does not exist.`,
-        [`${L.corpus}:${L.unit}.${urow[1]}`]);
-    }
     if (vn < 1) throw new ToolError(`Verse numbers start at 1; ${L.locus} does not exist.`);
     const shard = await this.packFile(p, `text/${L.corpus}/${L.unit}.json`);
     const rec = shard?.[L.locus] ?? null;
+    // In a sparse edition the count is not the highest numbered passage.
+    if (!rec && urow && urow[1] && vn > urow[1]) {
+      throw new ToolError(`${this.corpusTitle.get(L.corpus) ?? p.title} ${L.unit} has ${fmt(urow[1])} verses; ${L.locus} does not exist.`,
+        [`${L.corpus}:${L.unit}.${urow[1]}`]);
+    }
     const corpusSources = p.sources.filter((s) => (s.corpora ?? []).includes(L.corpus) && s.role === "primary-text");
     let sanskrit = null;
     if (rec && (rec.dev || rec.sa)) {

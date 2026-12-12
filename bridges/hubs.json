@@ -352,6 +352,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "caraka",
         "gita",
         "mbh",
         "ram",
@@ -1222,6 +1223,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "caraka",
         "devi",
         "gita",
         "trika",
@@ -1471,6 +1473,7 @@
       "label": "Prāṇa",
       "origin": "auto-cross-text",
       "packs": [
+        "caraka",
         "devi",
         "gita",
         "mbh",
@@ -1585,6 +1588,7 @@
       "origin": "curated",
       "packs": [
         "ashta",
+        "caraka",
         "gita",
         "mbh",
         "trika",
@@ -1642,6 +1646,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "caraka",
         "gita",
         "mbh",
         "ram",
@@ -1848,6 +1853,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "caraka",
         "gita",
         "mbh",
         "ram",
@@ -2267,6 +2273,7 @@
       "origin": "auto-cross-text",
       "packs": [
         "ashta",
+        "caraka",
         "gita",
         "mbh",
         "ram",
@@ -3163,6 +3170,7 @@
       "label": "Indra",
       "origin": "curated",
       "packs": [
+        "caraka",
         "devi",
         "mbh",
         "ram",
@@ -3602,6 +3610,7 @@
       "label": "Nārada",
       "origin": "curated",
       "packs": [
+        "caraka",
         "mbh",
         "ram",
         "upan"
@@ -4312,6 +4321,7 @@
       "label": "Vasiṣṭha",
       "origin": "curated",
       "packs": [
+        "caraka",
         "mbh",
         "ram",
         "veda"
@@ -4625,6 +4635,7 @@
       "label": "Himavat",
       "origin": "auto-cross-text",
       "packs": [
+        "caraka",
         "devi",
         "mbh"
       ]

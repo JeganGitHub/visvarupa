@@ -1,0 +1,13 @@
+{
+  "count": 2,
+  "items": [
+    {
+      "reason": "The edition inventory lists 20 labels that do not fit their enclosing numeric locator. Those fragments await collation.",
+      "scope": "Source address exceptions"
+    },
+    {
+      "reason": "The edition inventory lists unnumbered blocks by reader unit. Assign a checked witness address before including them.",
+      "scope": "Unnumbered material"
+    }
+  ]
+}

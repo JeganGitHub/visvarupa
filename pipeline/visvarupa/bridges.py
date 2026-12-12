@@ -205,6 +205,33 @@ HUB_EXTRA_MEMBERS = {
     "canon:person/janaka": {"upan:person/janaka": "the Bṛhadāraṇyaka's Janaka of Videha, Yājñavalkya's royal pupil: "
                                                   "the dynastic name the epics and the Aṣṭāvakra Gītā share"},
 }
+
+# These members have attested Caraka loci. Ayurvedic and philosophical uses
+# of shared terms are editorial comparisons, with their own review status.
+CARAKA_MEMBERS = (
+    ("canon:person/indra", "caraka:person/indra", "cs:1.1.1.23", "approved",
+     "Śatakratu teaches Bharadvāja in the opening account of transmission."),
+    ("canon:person/narada", "caraka:person/narada", "cs:1.1.1.8", "approved",
+     "Nārada is named with the sages in the opening assembly."),
+    ("canon:person/vasishtha", "caraka:person/vasishtha", "cs:1.1.1.8", "approved",
+     "Vasiṣṭha appears among the assembled sages."),
+    ("canon:place/himavat", "caraka:place/himavat", "cs:1.1.1.7", "approved",
+     "The sages gather at the side of Himavat."),
+    ("canon:concept/purusha", "caraka:concept/purusha", "cs:4.1.1.16", "review",
+     "The passage distinguishes a six-constituent person from consciousness considered alone."),
+    ("canon:concept/manas", "caraka:concept/manas", "cs:4.1.1.18", "review",
+     "Mind accounts for differences in whether knowledge arises."),
+    ("canon:concept/atman", "caraka:concept/atman", "cs:4.1.1.54", "review",
+     "The passage discusses the knower in relation to the other elements of experience."),
+    ("canon:concept/prana", "caraka:concept/prana", "cs:4.1.1.70", "review",
+     "Prāṇa and apāna appear among the signs of living agency."),
+    ("canon:concept/rajas", "caraka:concept/rajas", "cs:4.1.1.36", "review",
+     "Rajas and tamas figure in the account of continuing association."),
+    ("canon:concept/tamas", "caraka:concept/tamas", "cs:4.1.1.36", "review",
+     "Tamas is discussed jointly with rajas and the growth of sattva."),
+    ("canon:concept/sattva", "caraka:concept/sattva", "cs:4.1.1.36", "review",
+     "The passage distinguishes growth of sattva from the persistence of rajas and tamas."),
+)
 TEXT_HUBS = [("text", "gitartha-sangraha", "Gītārthasaṅgraha",
               "Abhinavagupta's commentary on the Bhagavad Gītā (Kashmir recension) – the Trika reading of the Gītā")]
 TEXT_HUB_AUTHORS = {"canon:text/gitartha-sangraha": ["trika:person/abhinavagupta"]}
@@ -290,6 +317,8 @@ def build_bridges() -> dict:
     def members_for(keys: set[str], kinds: list[str], hub_kind: str, hid: str) -> list[tuple[str, str]]:
         res = []
         for pid, P in packs.items():
+            if pid == "caraka":
+                continue
             for nid, n in P["nodes"].items():
                 if n.kind not in kinds:
                     continue
@@ -326,6 +355,8 @@ def build_bridges() -> dict:
         sorted(set(packs) - {"mbh", "ram", "veda", "gita", "upan", "trika"})
     by_key: dict[tuple, dict] = defaultdict(lambda: defaultdict(list))
     for pid in order:
+        if pid == "caraka":
+            continue
         for nid, n in packs[pid]["nodes"].items():
             if n.kind not in AUTO_HUB_KINDS:
                 continue
@@ -386,6 +417,20 @@ def build_bridges() -> dict:
             taken.add(nid)
         stats["auto_hubs"] += 1
         stats[f"auto_hubs:{origin}:{kind}"] += 1
+
+    caraka = packs.get("caraka")
+    if caraka:
+        for hid, nid, locus, status, why in CARAKA_MEMBERS:
+            node = caraka["nodes"].get(nid)
+            if node is None or hid not in hubs or locus not in caraka["texted"]:
+                continue
+            if not any(p.locus == locus for p in node.prov) and locus not in caraka["edge_loci"].get(nid, ()):
+                continue
+            hub = hubs[hid]
+            hub["packs"] = sorted({*hub["packs"], "caraka"})
+            links.append({"s": nid, "p": "INSTANCE_OF" if hub["kind"] == "concept" else "SAME_AS", "t": hid,
+                          "kind": "hub", "basis": "editorial", "status": status, "prov": [{"locus": locus}],
+                          "why": why, "method": "curated"})
 
     # ---- 1. Gītā ⊂ Bhīṣmaparvan ---------------------------------------------------------------------
     tsv = repo_root() / "bridges/align/gita~bhishma.tsv"

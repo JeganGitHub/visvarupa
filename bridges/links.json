@@ -1818,6 +1818,111 @@
       "why": "Yoga (ashta) ↔ shared concept Yoga (curated hub: maintainer-reviewed identity)"
     },
     {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "cs:4.1.1.54"
+        }
+      ],
+      "s": "caraka:concept/atman",
+      "status": "review",
+      "t": "canon:concept/atman",
+      "why": "The passage discusses the knower in relation to the other elements of experience."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "cs:4.1.1.18"
+        }
+      ],
+      "s": "caraka:concept/manas",
+      "status": "review",
+      "t": "canon:concept/manas",
+      "why": "Mind accounts for differences in whether knowledge arises."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "cs:4.1.1.70"
+        }
+      ],
+      "s": "caraka:concept/prana",
+      "status": "review",
+      "t": "canon:concept/prana",
+      "why": "Prāṇa and apāna appear among the signs of living agency."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "cs:4.1.1.16"
+        }
+      ],
+      "s": "caraka:concept/purusha",
+      "status": "review",
+      "t": "canon:concept/purusha",
+      "why": "The passage distinguishes a six-constituent person from consciousness considered alone."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "cs:4.1.1.36"
+        }
+      ],
+      "s": "caraka:concept/rajas",
+      "status": "review",
+      "t": "canon:concept/rajas",
+      "why": "Rajas and tamas figure in the account of continuing association."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "cs:4.1.1.36"
+        }
+      ],
+      "s": "caraka:concept/sattva",
+      "status": "review",
+      "t": "canon:concept/sattva",
+      "why": "The passage distinguishes growth of sattva from the persistence of rajas and tamas."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "INSTANCE_OF",
+      "prov": [
+        {
+          "locus": "cs:4.1.1.36"
+        }
+      ],
+      "s": "caraka:concept/tamas",
+      "status": "review",
+      "t": "canon:concept/tamas",
+      "why": "Tamas is discussed jointly with rajas and the growth of sattva."
+    },
+    {
       "basis": "derived",
       "kind": "hub",
       "method": "label-key",
@@ -8551,6 +8656,66 @@
       "status": "approved",
       "t": "canon:person/vishnu",
       "why": "Viṣṇu (ashta) ↔ shared person Viṣṇu (curated hub: maintainer-reviewed identity)"
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "cs:1.1.1.23"
+        }
+      ],
+      "s": "caraka:person/indra",
+      "status": "approved",
+      "t": "canon:person/indra",
+      "why": "Śatakratu teaches Bharadvāja in the opening account of transmission."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "cs:1.1.1.8"
+        }
+      ],
+      "s": "caraka:person/narada",
+      "status": "approved",
+      "t": "canon:person/narada",
+      "why": "Nārada is named with the sages in the opening assembly."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "cs:1.1.1.8"
+        }
+      ],
+      "s": "caraka:person/vasishtha",
+      "status": "approved",
+      "t": "canon:person/vasishtha",
+      "why": "Vasiṣṭha appears among the assembled sages."
+    },
+    {
+      "basis": "editorial",
+      "kind": "hub",
+      "method": "curated",
+      "p": "SAME_AS",
+      "prov": [
+        {
+          "locus": "cs:1.1.1.7"
+        }
+      ],
+      "s": "caraka:place/himavat",
+      "status": "approved",
+      "t": "canon:place/himavat",
+      "why": "The sages gather at the side of Himavat."
     },
     {
       "basis": "derived",

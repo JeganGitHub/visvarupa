@@ -1,0 +1,125 @@
+{
+  "books": [
+    {
+      "batches": 36,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 15,
+      "claimed": 0,
+      "done": 1,
+      "n": 1,
+      "name": "Sthana 1",
+      "needs_fix": 0,
+      "pct": 2.8,
+      "review_edges": 0
+    },
+    {
+      "batches": 8,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 0,
+      "claimed": 0,
+      "done": 0,
+      "n": 2,
+      "name": "Sthana 2",
+      "needs_fix": 0,
+      "pct": 0.0,
+      "review_edges": 0
+    },
+    {
+      "batches": 9,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 0,
+      "claimed": 0,
+      "done": 0,
+      "n": 3,
+      "name": "Sthana 3",
+      "needs_fix": 0,
+      "pct": 0.0,
+      "review_edges": 0
+    },
+    {
+      "batches": 9,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 68,
+      "claimed": 0,
+      "done": 1,
+      "n": 4,
+      "name": "Sthana 4",
+      "needs_fix": 0,
+      "pct": 11.1,
+      "review_edges": 0
+    },
+    {
+      "batches": 12,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 0,
+      "claimed": 0,
+      "done": 0,
+      "n": 5,
+      "name": "Sthana 5",
+      "needs_fix": 0,
+      "pct": 0.0,
+      "review_edges": 0
+    },
+    {
+      "batches": 78,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 0,
+      "claimed": 0,
+      "done": 0,
+      "n": 6,
+      "name": "Sthana 6",
+      "needs_fix": 0,
+      "pct": 0.0,
+      "review_edges": 0
+    },
+    {
+      "batches": 12,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 0,
+      "claimed": 0,
+      "done": 0,
+      "n": 7,
+      "name": "Sthana 7",
+      "needs_fix": 0,
+      "pct": 0.0,
+      "review_edges": 0
+    },
+    {
+      "batches": 12,
+      "causal_batches": 0,
+      "causal_done": 0,
+      "causal_edges": 0,
+      "claimed": 0,
+      "done": 0,
+      "n": 8,
+      "name": "Sthana 8",
+      "needs_fix": 0,
+      "pct": 0.0,
+      "review_edges": 0
+    }
+  ],
+  "epic": "charaka",
+  "prompt_version": "text-v1",
+  "totals": {
+    "batches": 176,
+    "causal_edges": 83,
+    "done": 2,
+    "mechanics": {
+      "boon": 0,
+      "conflict": 0,
+      "curse": 0,
+      "prophecy": 0,
+      "vow": 0
+    },
+    "pct": 1.14,
+    "review_edges": 0
+  },
+  "updated": "2026-12-12"
+}
